@@ -13,7 +13,7 @@
 
 I am a detail-oriented and solutions-driven IT professional with strong expertise in managing hardware, software, networking, and cybersecurity systems. I am passionate about streamlining IT processes, enhancing data security, and troubleshooting complex issues to support business operations effectively.
 
-Completed a **BSc in Computer Science** at AI Professional College and Currently pursuing a **BSc in Software Development** at BYU Idaho Online, I combine theoretical knowledge with practical problem-solving skills to deliver impactful technology solutions.
+Completed a **BSc in Computer Science** at AI Professional College and a **BSc in Software Development** at BYU Idaho Online, I combine theoretical knowledge with practical problem-solving skills to deliver impactful technology solutions.
 
 ---
 
